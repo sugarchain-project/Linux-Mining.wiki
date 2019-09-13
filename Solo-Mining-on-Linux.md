@@ -60,7 +60,7 @@ cd cpuminer-opt-sugarchain && \
 1. First, make sure the wallet is running **Important:** Wallet must be running and fully synced when mining, if not mining will stop.
 2. In a new Terminal, type the following
 ```
-./cpuminer -a yespower -o http://127.0.0.1:34229 --no-longpoll -u (same as rpcuser) -p (same as rpcpassword) --coinbase-addr=(your sugarchain address) -t1 (increase number to add more hashing power)
+./cpuminer -a yespower -o http://127.0.0.1:34229 --no-longpoll -u (same as rpcuser) -p (same as rpcpassword) --coinbase-addr=(your sugarchain address) -t1 (increase number to add more hashing power) --api-bind=127.0.0.1:4049
 ```
 
 ![Mining!!](https://i.imgur.com/r7RfcJS.jpg)
