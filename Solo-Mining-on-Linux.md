@@ -26,7 +26,7 @@ rpcpassword=(anything you want)
 3. Close the text file and leave wallet running
 
 ## Step 3: Miner setup
-1. Open new terminal windows and type:
+1. Open new terminal window and type:
 ```
 git clone https://github.com/cryptozeny/cpuminer-opt-sugarchain.git
 ```
