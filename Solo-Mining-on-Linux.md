@@ -17,7 +17,7 @@ This is a tutorial for solo mining on Linux. Please be aware that I am using Ele
 2. In the text file, copy and paste the following:
 ```
 server=1
-rpcport=34229
+rpcallowip=127.0.0.1
 rpcuser=(anything you want)
 rpcpassword=(anything you want)
 ```
